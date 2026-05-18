@@ -1,0 +1,332 @@
+/* 
+By:Eng.Ahmed Dahalan
+
+Date:16/5/2026
+
+Email:dahalanahmd98@gmail.com
+
+*/
+
+
+/* start generate css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: f-regular;
+}
+@font-face {
+  font-family: f-light;
+  src: url("../fonts/JF Flat light.ttf") format("opentype");
+}
+
+@font-face {
+  font-family: f-meduim;
+  src: url("../fonts/JF Flat medium.ttf") format("opentype");
+}
+
+@font-face {
+  font-family: f-regular;
+  src: url("../fonts/JF-Flat-regular.ttf") format("opentype");
+}
+
+.container{
+    width: 85%;
+    margin: 0 auto;
+}
+.clear{
+    clear: both;
+}
+
+.active{
+    background-color: #FFF568;
+    border-radius: 50px;
+    padding: 6px 16px;
+}
+
+.btn-website{
+    background-color: #FFF568;
+    color: #505050;
+    padding: 12px 40px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-family: f-meduim;
+    display: inline-block;
+    margin-top: 20px;
+    transition: all 0.5s linear; 
+}
+
+
+
+/* end start generate css */
+
+/* start navbar sec */
+
+.navbar-sec{
+    background-color: #59C6BC;
+    padding: 20px 0;
+}
+.navbar-sec .logo{
+    float: right;
+    color: #fff;
+    font-size: 22px;
+}
+.navbar-sec .logo span{
+    color: #FFF568;
+}
+.navbar-sec .links{
+    float: left;
+    list-style: none;
+}
+.navbar-sec .links li{
+    display: inline-block;
+    margin-left: 12px;
+}
+.navbar-sec .links li:last-child{
+    margin: 0;
+}
+.navbar-sec .links li a{
+    color: #fff;
+    font-size: 15px;
+}
+
+.navbar-sec .links li.active a{
+    color: #505050;
+}
+
+/* End navbar sec */
+
+/* start header sec css */
+
+.header-sec .btn-website:hover{
+background-color: transparent;
+color: #FFF568;
+border: 1px solid #FFF568;
+}
+.header-sec{
+    min-height: 610px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding-top: 100px ;
+}
+.header-sec .content h1{
+    color: #fff;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.header-sec .content p{
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 30px;
+    width: 400px;
+}
+
+
+/* end header sec css */
+
+/* start flex sec */
+
+.flex-sec{
+    background-color: #fff;
+    padding: 60px 0;
+}
+.flex-sec .boxes{
+    display: flex;
+}
+@media (min-width:320px) and (max-width:991px){
+    .flex-sec .boxes{
+        flex-direction: column;
+    }
+}
+
+.flex-sec .box{
+    flex: 1;
+    padding: 80px 30px;
+}
+
+.flex-sec .box:nth-child(1){
+    background-color: #2D98A2;
+    transition: 1s;
+}
+.flex-sec .box:nth-child(1):hover{
+    transform: translateY(-10px);
+
+}
+.flex-sec .box:nth-child(2){
+    background-color: #4FC5BA;
+    transition: 1s;
+}
+.flex-sec .box:nth-child(2):hover{
+    transform: translateY(-10px);
+
+}
+.flex-sec .box:nth-child(3){
+    background-color: #EB774C;
+    transition: 1s;
+}
+.flex-sec .box:nth-child(3):hover{
+    transform: translateY(-10px);
+
+}
+.flex-sec .box:nth-child(4){
+    background-color: #EDBF47;
+    transition: 1s;
+}
+.flex-sec .box:nth-child(4):hover{
+    transform: translateY(-10px);
+
+}
+.flex-sec .box h3{
+    color: #fff;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+.flex-sec .box p{
+    color: #fff;
+    font-size: 17px;
+    line-height: 30px;
+}
+.flex-sec .box img{
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+/* end flex sec */
+
+/* start news sec css */
+
+.news-sec{
+    background-color: #FAFAFA;
+    padding: 60px 0;
+}
+
+.title-sec{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.title-sec h3{
+    font-size: 23px;
+    color: #505050;
+    font-family: f-meduim;
+}
+
+.title-sec h6{
+    color: #81D3CB;
+}
+
+.news-sec .boxes{
+    display: flex;
+}
+
+.news-sec .boxes .box{
+    flex: 1;
+    margin-left: 30px;
+    position: relative;
+}
+
+.news-sec .boxes .box:last-child{
+    margin-left: 0;
+}
+
+.news-sec .boxes .box .content{
+    background-color: #fff;
+    padding: 30px 20px;
+}
+
+.news-sec .boxes .box .content span{
+    color: #7B7B7B;
+    font-size: 15px;
+}
+.news-sec .boxes .box .content span i{
+    color: #59C6BC;
+    padding-left: 5px;
+    font-size: 20px;
+}
+
+.news-sec .boxes .box .content h2{
+    color: #989898;
+    margin-bottom: 10px;
+
+}
+
+.news-sec .boxes .box img{
+    width: 100%;
+}
+
+.news-sec .boxes .box .content p{
+    color: #B2B2B2;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+.news-sec .boxes .box .span-pos{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background-color: rgba(243, 236, 120, 0.8);
+    padding: 4px 10px;
+    border-radius: 5px;
+
+}
+
+/* end news sec css */
+
+/* start goales sec css */
+
+.goales-sec{
+    
+    min-height: 380px;
+    background-size: cover !important;
+position: relative;
+}
+
+.goales-sec .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(114, 192, 171, 0.7);
+    padding: 60px;
+}
+
+.goales-sec .title-sec h6,
+.goales-sec .title-sec h3
+{
+    color: #fff;
+}
+
+.goales-sec .boxes{
+    display: flex;
+    justify-content: center;
+}
+
+.goales-sec .boxes .box{
+    flex: 1;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.goales-sec .boxes .box img{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.goales-sec .boxes .box h5{
+    color: #505050;
+}
+
+.goales-sec .boxes .box h3{
+    font-size: 40px;
+    color: #fff;
+}
+
+
+
+/* end goales sec css */
